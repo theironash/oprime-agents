@@ -1,0 +1,23 @@
+// Agent-kit project settings. Created by /kit-init, edited by /kit-config and /sync.
+// Commit this file with the project. Missing file = safe defaults, sync off.
+{
+  "tests": {
+    // Run by coders and the orchestrator without asking (no DB writes, no server needed).
+    "safe": ["npm run test"],
+    // Allowed only after asking the user every time (DB writes, running server, etc.).
+    "ask": ["npm run test:integration"],
+    // Never run by agents (real accounts, live email, production data).
+    "never": [],
+    "lint": "npm run lint"
+  },
+  // "ask" = integration tests allowed but asked before every run; "off" = never.
+  "integrationTests": "ask",
+  "sync": {
+    "enabled": false,
+    "peerName": "",
+    "inbox": "",        // written by the peer repo, read here (path relative to this repo)
+    "outbox": "",       // written here, read by the peer (path relative to this repo, e.g. ../peer/SYNC.md)
+    "contract": "",     // API contract file
+    "triggerPaths": []  // changes under these paths require a sync entry
+  }
+}

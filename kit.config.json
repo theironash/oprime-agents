@@ -1,0 +1,12 @@
+{
+  "_comment": "Models per agent as provider/model#variant. Override without editing this file: copy to kit.config.local.json (git-ignored) and change only what you need, then re-run ./install.sh. Check names with `opencode models`.",
+  "models": {
+    "orchestrator": "opencode-go/kimi-k3.1-pro#high",
+    "scout": "opencode-go/kimi-k3.1-pro#high",
+    "coder": "opencode-go/kimi-k3.1-pro#high",
+    "tester": "opencode-go/kimi-k3.1-pro#high",
+    "shipper": "opencode-go/kimi-k3.1-pro#high",
+    "planner": "claude-agent/sonnet#medium",
+    "reviewer": "claude-agent/sonnet#medium"
+  }
+}
